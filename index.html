@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>社員インタビュー | 株式会社○○運送 採用サイト</title>
+  <meta name="description" content="運送会社の社員インタビュー。実際の職場環境ややりがいをお伝えします。">
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+
+  <!-- AOS Animation Library -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+  <style>
+    :root {
+      --primary: #005BAC;    /* 運送業らしい深いブルー */
+      --accent: #FF6B00;     /* オレンジアクセント */
+      --gray: #f5f5f5;
+      --text: #333;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Noto Sans JP', sans-serif;
+      color: var(--text);
+      line-height: 1.7;
+      background: #fff;
+    }
+
+    header {
+      background: var(--primary);
+      color: white;
+      padding: 1rem 0;
+      text-align: center;
+    }
+
+    header h1 {
+      font-size: 1.8rem;
+    }
+
+    nav {
+      margin-top: 0.5rem;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 1rem;
+      font-weight: 500;
+    }
+
+    main {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 2rem 1rem;
+    }
+
+    section {
+      margin-bottom: 5rem;
+    }
+
+    h2 {
+      font-size: 2rem;
+      text-align: center;
+      margin-bottom: 3rem;
+      color: var(--primary);
+    }
+
+    /* Hero Section */
+    .hero {
+      background: linear-gradient(rgba(0,91,172,0.8), rgba(0,91,172,0.8)), url('https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?ixlib=rb-4.0.3&auto=format&fit=crop&q=80');
+      background-size: cover;
+      background-position: center;
+      color: white;
+      text-align: center;
+      padding: 6rem 1rem;
+      border-radius: 0 0 20px 20px;
+    }
+
+    .hero h1 {
+      font-size: 3rem;
+      margin-bottom: 1rem;
+    }
+
+    .hero p {
+      font-size: 1.3rem;
+      max-width: 800px;
+      margin: 0 auto;
+    }
+
+    /* Interview Section */
+    .interview-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 2rem;
+    }
+
+    .interview-card {
+      background: white;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+      transition: transform 0.3s;
+    }
+
+    .interview-card:hover {
+      transform: translateY(-10px);
+    }
+
+    .interview-card img {
+      width: 100%;
+      height: 250px;
+      object-fit: cover;
+    }
+
+    .interview-body {
+      padding: 1.5rem;
+    }
+
+    .interview-body h3 {
+      color: var(--primary);
+      margin-bottom: 0.5rem;
+    }
+
+    .interview-body .job {
+      color: var(--accent);
+      font-weight: 500;
+      margin-bottom: 1rem;
+    }
+
+    /* Benefits Section */
+    .benefits {
+      background: var(--gray);
+      padding: 4rem 1rem;
+      border-radius: 20px;
+    }
+
+    .benefits-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 2rem;
+    }
+
+    .benefit-card {
+      background: white;
+      padding: 2rem;
+      border-radius: 12px;
+      text-align: center;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+    }
+
+    .benefit-card h3 {
+      color: var(--primary);
+      margin: 1rem 0;
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      .hero h1 {
+        font-size: 2.2rem;
+      }
+      .hero p {
+        font-size: 1.1rem;
+      }
+      h2 {
+        font-size: 1.8rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>株式会社○○運送</h1>
+    <nav>
+      <a href="#">トップ</a>
+      <a href="#">仕事内容</a>
+      <a href="#">社員インタビュー</a>
+      <a href="#">福利厚生</a>
+      <a href="#">応募する</a>
+    </nav>
+  </header>
+
+  <div class="hero" data-aos="fade-down">
+    <h1>社員の声</h1>
+    <p>実際に働く先輩たちのリアルな声をお届けします。やりがいや職場の雰囲気を感じてください。</p>
+  </div>
+
+  <main>
+
+    <section class="interviews">
+      <h2 data-aos="fade-up">先輩社員インタビュー</h2>
+
+      <div class="interview-grid">
+        <div class="interview-card" data-aos="fade-up" data-aos-delay="100">
+          <img src="https://images.unsplash.com/photo-1557862921-37829c790f19?ixlib=rb-4.0.3&auto=format&fit=crop&q=80" alt="ドライバー 山田太郎さん">
+          <div class="interview-body">
+            <h3>山田 太郎</h3>
+            <p class="job">ルート配送ドライバー（入社5年目）</p>
+            <p>「自分のペースで働けるのが魅力です。安全運転が評価される制度もあり、毎日やりがいを感じています。お客様から『いつもありがとう』と言われる瞬間が最高です。」</p>
+          </div>
+        </div>
+
+        <div class="interview-card" data-aos="fade-up" data-aos-delay="200">
+          <img src="https://images.unsplash.com/photo-1573496358961-3c85ce5778d2?ixlib=rb-4.0.3&auto=format&fit=crop&q=80" alt="倉庫スタッフ 佐藤花子さん">
+          <div class="interview-body">
+            <h3>佐藤 花子</h3>
+            <p class="job">倉庫管理スタッフ（入社3年目）</p>
+            <p>「チームワークが抜群で、女性も活躍しやすい環境です。フォークリフト資格も会社負担で取得でき、キャリアアップが実感できます。」</p>
+          </div>
+        </div>
+
+        <div class="interview-card" data-aos="fade-up" data-aos-delay="300">
+          <img src="https://images.unsplash.com/photo-1556157382-97eda2d9aa14?ixlib=rb-4.0.3&auto=format&fit=crop&q=80" alt="事務スタッフ 鈴木一郎さん">
+          <div class="interview-body">
+            <h3>鈴木 一郎</h3>
+            <p class="job">運行管理事務（入社8年目）</p>
+            <p>「ドライバーさんのサポートを通じて、物流の大切さを実感しています。残業も少なく、プライベートも充実させられます。」</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="benefits">
+      <h2 data-aos="fade-up">福利厚生の一部をご紹介</h2>
+
+      <div class="benefits-grid">
+        <div class="benefit-card" data-aos="zoom-in">
+          <h3>資格取得支援</h3>
+          <p>大型免許・フォークリフトなど、業務に必要な資格は全額会社負担</p>
+        </div>
+        <div class="benefit-card" data-aos="zoom-in" data-aos-delay="100">
+          <h3>賞与年2回</h3>
+          <p>業績に応じた賞与＋安全運転手当など各種手当充実</p>
+        </div>
+        <div class="benefit-card" data-aos="zoom-in" data-aos-delay="200">
+          <h3>完全週休2日制</h3>
+          <p>プライベートも大切に。有給取得率80%以上</p>
+        </div>
+        <div class="benefit-card" data-aos="zoom-in" data-aos-delay="300">
+          <h3>社宅・寮完備</h3>
+          <p>遠方からの入社も安心。家具家電付きの快適な寮をご用意</p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- AOS Script -->
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script>
+    AOS.init({
+      duration: 800,
+      once: true
+    });
+  </script>
+</body>
+</html>
